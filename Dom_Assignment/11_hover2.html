@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 1000px;
+            height: 600px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://cdn-imgix.headout.com/tour/19364/TOUR-IMAGE/a0f87f7e-434d-4c3c-9584-f7ee351d5f64-10432-dubai-img-worlds-of-adventure---uae-resident-offer-01.jpg" alt="before">
+    </div>
+
+
+    <script>
+        const img = document.querySelector("img");
+        img.addEventListener('mouseover', ()=>{
+            console.log(img.src);
+            
+            // img.src.textContent = 
+         
+            img.src = "https://media1.thrillophilia.com/filestore/v7h4ylcvnjh7dkpxg85jgw5gfqx4_IMG%20World%20Dubai%20Fun%20(1).jpg"
+        },1000)
+
+        img.addEventListener('mouseleave',()=>{
+             img.src="https://cdn-imgix.headout.com/tour/19364/TOUR-IMAGE/a0f87f7e-434d-4c3c-9584-f7ee351d5f64-10432-dubai-img-worlds-of-adventure---uae-resident-offer-01.jpg"
+        } )
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box">
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Mango</li>
+            <li>Kiwi</li>
+            <li>Orange</li>
+        </ul>
+        <button>Click Me !</button>
+
+
+        <script>
+            let li1 = document.querySelectorAll("li");
+            let ul = document.querySelector("ul");
+            const  btn = document.querySelector("button")
+            let arr = ["BMW", "Supraa", "Toyoto", "Ninja", "Pulsur", "Audi"]
+            let count = 0;
+
+            btn.addEventListener('click', ()=>{
+                const li = document.createElement('li');
+                // for(let i = 0 ; i < li.length; i++){
+                //     li[i].innerHTML = arr[i];
+
+                // }
+                if(count < arr.length) {
+                    li.textContent = arr[count]
+                    count ++;
+                    ul.appendChild(li)
+
+                } else {
+                    li.textContent = "newItem" + count
+                    count ++
+                    ul.appendChild(li)
+                }
+                
+
+
+
+            });
+        </script>
+    </div>
+</body>
+</html>

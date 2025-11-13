@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BgColorChange</title>
+    <style>
+        .box {
+            height: 3000px;
+            width: 500px;
+            background-color: aqua;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">this is div</div>
+    <script>
+        const scroll = document.querySelector(".box")
+        let box = document.querySelector(".box")
+                document.addEventListener('scroll', function() {
+                box.style.backgroundColor = "yellow";
+            });
+
+            // document.addEventListener("scrol")
+            
+            // box.scrollTo(0, 500)  
+            // console.log("helo ");
+            // window.addEventListener("scroll", () => {
+            //     const scrollY = window.scrollY
+
+            //     if (scrollY > 200) {
+            //         box.style.backgroundColor = "black";
+
+            //     } else {
+            //         console.log("hello hoe are you");
+
+            //         box.style.backgroundColor = "orange";
+            //     }
+            // });
+
+        // box.style.backgroundColor = "yellow";
+
+
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>

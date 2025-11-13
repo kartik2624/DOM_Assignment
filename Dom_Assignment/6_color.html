@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 600px;
+            width: 1400px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: aquamarine;
+        }
+        .btn{
+
+            padding: 10px;
+            border-radius: 10px;
+            color: darkred;
+            background-color: burlywood;
+
+        }
+        .p{
+            color: black;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p class="p">Click the button to change color:</p>
+        <button class="btn"> Double Click me !</button>
+
+    </div>
+
+
+    <script>
+        function getColor(){
+            let val1 = Math.floor(0 + Math.random() * 255)
+            let val2 = Math.floor(0 + Math.random() * 255)
+            let val3 = Math.floor(0 + Math.random() * 255)
+            return `rgb(${val1},${val2},${val3})`
+
+        }
+
+        const box = document.querySelector(".box");
+        const p = document.querySelector('.p');
+        const btn = document.querySelector(".btn");
+
+        btn.addEventListener('dblclick', ()=>{
+            box.style.backgroundColor = getColor()
+            p.style.color = getColor()
+            btn.style.backgroundColor = getColor()
+            btn.style.color = getColor()
+            
+            
+        })
+
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 737px;
+            width: 1527px;
+            border: 2px solid black;
+            background-color: lightyellow;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"><P> Move your Mouse here :</P>
+        <p>x: <span class="x"></span></p>
+        <p >y: <span class="y"></span></p>
+
+    </div>
+
+    <script>
+        const box = document.querySelector(".box");
+        const x = document.querySelector(".x");
+        const y = document.querySelector(".y")
+
+        document.addEventListener("mousemove", (e)=>{
+            x.textContent = e.offsetX;
+            y.textContent = e.offsetY;
+        })
+    </script>
+</body>
+</html>

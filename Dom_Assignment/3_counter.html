@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button type="button" class="btn"> Click Me !</button>
+    <p> Button clicked by <span>00</span> Times</p>
+
+
+
+
+    <script>
+
+        const btn = document.querySelector(".btn");
+        let times = document.getElementsByTagName("span")[0]
+        console.log(btn);
+        
+        let count = 0;
+        function counter(){
+            count+=1;
+            times.textContent = count
+           
+
+        }
+        btn.addEventListener('click', counter)
+       
+    
+        
+    </script>
+</body>
+</html>

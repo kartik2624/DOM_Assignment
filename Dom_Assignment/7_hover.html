@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .box{
+        height: 300px;
+        width: 600px;
+        border: 2px solid grey;
+        background-color: aquamarine;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+     }
+     p{
+        color: black;
+        font-family: sans-serif;
+        font-weight: 900;
+     }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p hidden>I am a hidden text</p>
+    </div>
+
+
+    <script>
+
+        const box = document.querySelector(".box");
+        const p = document.querySelector("p")
+
+        box.addEventListener('mouseover', ()=>{
+            p.hidden = false
+        })
+        box.addEventListener('mouseleave', ()=>{
+            p.hidden = true
+        })
+    </script>
+</body>
+</html>
